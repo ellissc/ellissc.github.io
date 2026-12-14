@@ -1,5 +1,7 @@
 ---
 title: "Teaching"
+image: img/social-card.png
+image-alt: "Ellis Cain, Ph.D., Postdoctoral Fellow, Computing, Kenyon College"
 toc: true
 toc-depth: 3
 ---
@@ -15,14 +17,6 @@ toc-depth: 3
 
 - Introduction to Programming \*
 - Special Topics: Introduction to Programming with AI \*
-
-#### Planned and Upcoming Courses
-
-- Computers and Language \*
-- Minds and Machines \*
-- Introduction to Population Simulations \*
-
-*Please feel free to reach out if you'd like to see any of these syllabi!*
 
 ---
 
@@ -50,4 +44,15 @@ toc-depth: 3
 
 **Textbook Chapters**
 
-- Co-authored the Word Embeddings chapter in the open-source *[Neural Networks and Cognitive Science](https://github.com/simbrain/NeuralNetworksCogSciBook)* textbook, and built an accompanying interactive teaching tool for word embeddings in **[SimBrain](https://simbrain.net/)**.
+I co-authored the Word Embeddings chapter in the open-source *[Neural Networks and Cognitive Science](https://github.com/simbrain/NeuralNetworksCogSciBook)* textbook, and built an accompanying interactive teaching tool for word embeddings in **[SimBrain](https://simbrain.net/)**.
+
+![The word embedding simulation in SimBrain: a short, whimsical text corpus (center) is turned into co-occurrence vectors, which are projected into two dimensions with PCA (right) so students can see which words end up close together (though no vectors are plotted yet).](img/simbrain-word-embeddings.webp){fig-alt="Screenshot of the SimBrain word embeddings simulation, showing a documentation panel, a Text World window with a short corpus of sentences, and an Activations window with a PCA projection plot."}
+
+**Courses I've Designed**
+
+- **Data Science for Psychology:** A beginner-level introduction to R, the `tidyverse`, and `ggplot2`, taught as a flipped classroom in which students explore how to process real, messy psychology datasets and learn how data science techniques and open science support replication.
+- **Minds and Machines:** An interdisciplinary survey of psychology, cognitive science, and AI that starts from core findings about the mind to neural networks and large language models, as students build simple neural network models of cognition and test modern AI systems against human behavior.
+- **Simulations of Society:** A hands-on introduction to agent-based modeling in NetLogo, building classic models of social science phenomena to understand how social patterns emerge from individual behavior.
+- **Computers and Language:** An introduction to computational linguistics in Python that progresses from linguistic structure and word frequencies to word embeddings and LLMs, asking whether these models can shed light on how humans process and use language.
+
+*Please reach out if you'd like to see any of these syllabi!*

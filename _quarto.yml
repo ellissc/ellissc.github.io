@@ -22,12 +22,10 @@ website:
     left:
       - text: "About"
         href: index.qmd
-      - text: "Research"
-        href: projects.qmd
       - text: "Teaching"
         href: teaching.qmd
-      - text: "CV"
-        href: cv.qmd
+      - text: "Research"
+        href: projects.qmd
       - text: "DAT Group"
         menu:
           - text: "Overview"
@@ -36,6 +34,8 @@ website:
             href: group.qmd#group-members
           - text: "Join"
             href: group.qmd#join-my-research-group
+      - text: "CV"
+        href: cv.qmd
 
 format:
   html:
